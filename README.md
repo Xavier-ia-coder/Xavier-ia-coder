@@ -7,7 +7,7 @@
 
 <p align="center"><img src="./assets/banner-decodifica.svg" width="100%" alt="Xavier. Dados, IA e automação" /></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/gustavo-dos-santos-xavier-015790210"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://xav.app.br"><img src="https://img.shields.io/badge/XAV.APP.BR-111111?style=for-the-badge" /></a> <img src="https://img.shields.io/badge/STATUS-ABERTO%20A%20OPORTUNIDADES-c2185b?style=for-the-badge&labelColor=555" /></p>
+<p align="center"><a href="https://www.linkedin.com/in/gustavo-dos-santos-xavier-015790210"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://xav.app.br"><img src="https://img.shields.io/badge/XAV.APP.BR-111111?style=for-the-badge" /></a></p>
 
 <p align="center"><img src="./assets/numeros.svg" width="100%" alt="4 empresas, 27 tecnologias, 9 agentes de IA, mais de 4 anos em finanças" /></p>
 
